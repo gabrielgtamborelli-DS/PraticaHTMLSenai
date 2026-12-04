@@ -1,0 +1,15 @@
+/* 8 Config de Responsividade */
+
+@media (max-width: 760px) {
+     .fundo{
+        display:none;
+     }
+
+     .login{
+        width: 100%;
+        min-height: 100vh;
+        padding: 24px 16px;
+        background-color: #fff;
+
+     }
+}
